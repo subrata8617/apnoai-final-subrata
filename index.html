@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeNest Computer Academy — Learn Computers the Practical Way</title>
+<meta name="description" content="Online computer coaching: Basic Computer, Web Design and Programming. Small batches, live classes, hands-on practice.">
+<style>
+:root{--brand:#7c3aed;--brand-dark:#312e81;--accent:#06b6d4;--hot:#f59e0b;--ink:#1e1b4b;--paper:#f5f3ff;--card:#ffffff;--line:#ddd6fe;--muted:#6b6894;--nav:rgba(255,255,255,.85);}
+[data-theme="dark"]{--ink:#ede9fe;--paper:#0b0a1f;--card:#15133a;--line:#2e2a6b;--muted:#a5a1d6;--nav:rgba(11,10,31,.85);--brand:#a78bfa;--brand-dark:#c4b5fd;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;transition:background .3s,color .3s;}
+nav{position:sticky;top:0;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:14px 6%;z-index:10;flex-wrap:wrap;gap:8px;}
+.logo{font-weight:800;font-size:20px;background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent;}
+nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap;align-items:center;}
+nav a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;}
+nav a:hover{color:var(--accent);}
+#theme{border:1px solid var(--line);background:var(--card);color:var(--ink);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:17px;}
+@keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+.hero{padding:80px 6%;background:radial-gradient(circle at 15% 20%,#7c3aed 0%,transparent 45%),radial-gradient(circle at 85% 80%,#06b6d4 0%,transparent 40%),#1e1b4b;color:#fff;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;}
+.hero h1{font-size:42px;line-height:1.15;margin-bottom:14px;animation:rise .7s ease both;}
+.hero p{max-width:520px;margin-bottom:26px;font-size:17px;opacity:.95;animation:rise .7s ease .15s both;}
+.btn{display:inline-block;background:linear-gradient(90deg,#f59e0b,#f97316);color:#1e1b4b;padding:12px 28px;border-radius:999px;font-weight:800;text-decoration:none;animation:rise .7s ease .3s both;}
+.code{background:rgba(10,8,40,.8);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px 20px;font-family:Consolas,monospace;font-size:14px;line-height:1.8;animation:rise .7s ease .4s both;}
+.code i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;}
+.code .k{color:#c4b5fd;}.code .s{color:#5eead4;}.code .c{color:#94a3b8;}
+section{padding:60px 6%;}
+h2{font-size:28px;margin-bottom:8px;color:var(--brand-dark);}
+.sub{color:var(--muted);margin-bottom:28px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:4px solid var(--brand);transition:transform .2s,box-shadow .2s;}
+.card:nth-child(2){border-top-color:var(--accent);}.card:nth-child(3){border-top-color:var(--hot);}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(124,58,237,.25);}
+.card h3{margin-bottom:8px;font-size:18px;}
+.card p{font-size:14px;color:var(--muted);}
+.btn-small{display:inline-block;margin:12px 8px 0 0;padding:8px 18px;background:linear-gradient(90deg,#7c3aed,#06b6d4);color:#fff;border:0;border-radius:999px;text-decoration:none;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;}
+.btn-small.alt{background:transparent;color:var(--ink);border:1px solid var(--line);}
+.quote{background:var(--card);border-left:4px solid var(--accent);padding:18px 22px;border-radius:8px;margin-bottom:14px;font-style:italic;}
+.quote b{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted);}
+.whats-float{position:fixed;bottom:22px;right:22px;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35);z-index:20;transition:transform .2s;}
+.whats-float:hover{transform:scale(1.1);}
+footer{background:#0b0a1f;color:#c4c1ee;padding:34px 6%;text-align:center;font-size:13px;border-top:1px solid #2e2a6b;}
+footer a{color:#5eead4;}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px;}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:56px 6%;}nav ul{gap:12px;}.hero h1{font-size:30px;}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">CodeNest Computer Academy</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button id="theme" type="button" aria-label="Switch dark or light mode">🌙</button></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Learn Computers by Doing.</h1>
+    <p>Live online classes in small batches, from basic computer skills to web design and programming. Practice in every class, doubts solved the same day.</p>
+    <a class="btn" href="#courses">See Our Courses</a>
+  </div>
+  <div class="code" aria-hidden="true">
+    <i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><br>
+    <span class="c">// your first lesson</span><br>
+    <span class="k">const</span> student = <span class="s">"You"</span>;<br>
+    <span class="k">const</span> goal = <span class="s">"Build a website"</span>;<br>
+    <span class="k">learn</span>(student, goal);
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p class="sub">Why students choose CodeNest.</p>
+  <p>CodeNest Computer Academy is run by Subrata Das, a Computer Science and Technology diploma student who builds websites and programs himself. Every class is live, online and hands-on, with a small batch so each student gets personal attention. You learn by building real things, not by memorising notes.</p>
+</section>
+
+<section id="courses">
+  <h2>Our Courses</h2>
+  <p class="sub">Three courses, from first click to first project.</p>
+  <div class="cards">
+    <div class="card"><h3>Basic Computer</h3><p>Typing, MS Word, Excel, PowerPoint, internet and email. Perfect for school students and beginners.</p></div>
+    <div class="card"><h3>Web Design</h3><p>HTML, CSS and JavaScript. Build and publish your own website by the end of the course.</p></div>
+    <div class="card"><h3>Programming</h3><p>Start with C or Python, learn logic and problem solving, and finish with small projects.</p></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>What Students Say</h2>
+  <p class="sub">Feedback from our learners.</p>
+  <div class="quote">"I could not even type properly before. Now I make Excel sheets for my father's shop."<b>— Riya, Basic Computer student</b></div>
+  <div class="quote">"Small batch means I can ask doubts anytime. I built my first website in three weeks."<b>— Arnab, Web Design student</b></div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p class="sub">Online classes, 6 PM to 9 PM, Monday to Saturday.</p>
+  <div class="cards">
+    <div class="card"><h3>WhatsApp</h3><p>Fastest reply for admission and batch details.</p><a class="btn-small" href="https://wa.me/918617258245" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <div class="card"><h3>Email</h3><p>sudhamaybalaram@gmail.com</p>
+      <a class="btn-small" href="https://mail.google.com/mail/?view=cm&to=sudhamaybalaram@gmail.com&su=Admission%20enquiry%20-%20CodeNest" target="_blank" rel="noopener">Write on Gmail</a>
+      <button class="btn-small alt" id="copyMail" type="button">Copy email</button>
+    </div>
+  </div>
+</section>
+
+<a class="whats-float" href="https://wa.me/918617258245" target="_blank" rel="noopener" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<footer>
+  <p>© 2026 CodeNest Computer Academy · Online classes across India · +91 86172 58245 · sudhamaybalaram@gmail.com</p>
+  <!-- STUDENT BRANDING LINE — uncomment karo aur apna naam + access key daalo:
+  <p style="margin-top:8px;font-size:12px">Crafted by <b>[Your Name]</b> · ApnoAI Web Development Intern, October 2026 · <a href="https://apnoai.com">apnoai.com</a> · Verify: apnoai.com/verify?id=[YOUR-ACCESS-KEY]</p>
+  -->
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme'), saved=null;
+  try{saved=localStorage.getItem('theme');}catch(e){}
+  var dark=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+  function apply(){root.setAttribute('data-theme',dark?'dark':'light');btn.textContent=dark?'☀️':'🌙';}
+  apply();
+  btn.addEventListener('click',function(){dark=!dark;apply();try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}});
+  var cp=document.getElementById('copyMail');
+  cp.addEventListener('click',function(){
+    var m='sudhamaybalaram@gmail.com';
+    function done(){cp.textContent='Copied!';setTimeout(function(){cp.textContent='Copy email';},1800);}
+    if(navigator.clipboard){navigator.clipboard.writeText(m).then(done,function(){prompt('Copy this email:',m);});}
+    else{prompt('Copy this email:',m);}
+  });
+})();
+</script>
+</body>
+</html>
